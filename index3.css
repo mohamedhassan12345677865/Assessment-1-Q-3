@@ -1,0 +1,150 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:16px;
+    line-height:1.7;
+    background-color:#eaf0fb;
+    color:#222;
+}
+
+/* HEADER */
+header{
+    background-color:#003399;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    border-bottom:5px solid #ffcc00;
+}
+
+header h1{
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+/* NAVIGATION */
+nav{
+    background-color:#002277;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    display:inline-block;
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    padding:8px 20px;
+}
+
+nav a:hover{
+    background-color:#ffcc00;
+    color:#003399;
+    border-radius:5px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:950px;
+    margin:30px auto;
+    padding:20px;
+}
+
+/* PAGE TITLE */
+.page-title{
+    background-color:#003399;
+    color:#ffcc00;
+    text-align:center;
+    padding:15px;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+/* SECTION */
+.section{
+    background-color:white;
+    padding:30px;
+    margin-bottom:20px;
+    border-left:6px solid #003399;
+    border-radius:5px;
+}
+
+.section h2{
+    color:#003399;
+    margin-bottom:15px;
+}
+
+/* IMAGE */
+.college-img{
+    width:100%;
+    border:3px solid #003399;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+/* DEPARTMENT LIST */
+.dept-list{
+    list-style:none;
+}
+
+.dept-list li{
+    display:inline-block;
+    background-color:#003399;
+    color:white;
+    padding:8px 15px;
+    margin:5px;
+    border-radius:20px;
+}
+
+/* FORM */
+.contact-form label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact-form button{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 25px;
+    background-color:#003399;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background-color:#ffcc00;
+    color:#003399;
+}
+
+/* DIVIDER */
+.page-divider{
+    margin:30px 0;
+    border-top:3px dashed #003399;
+}
+
+/* FOOTER */
+footer{
+    background-color:#003399;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
